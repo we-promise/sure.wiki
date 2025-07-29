@@ -1,0 +1,1 @@
+Self-hosting details can be found within the repo: [Hosting Documentation](https://github.com/we-promise/sure/tree/main/docs/hosting)
