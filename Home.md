@@ -3,7 +3,7 @@ Welcome to ~Sure~Maybe. We're glad you're (still) here!
 ## TL;DR
 
 - Why is this a Rails app? [Read this](https://x.com/Shpigford/status/1753188910304301260?s=20)
-- Have an unanswered question? [Join our Discord](https://discord.gg/36ZGBsxYEK) or [look at old Discussions](https://github.com/maybe-finance/maybe/discussions/new?category=general) - new ones will open up soon!
+- Have an unanswered question? [Join our Discord](https://discord.gg/36ZGBsxYEK)
 
 ## How to Contribute
 
