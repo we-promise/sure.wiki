@@ -1,4 +1,4 @@
-Welcome to ~Sure~Maybe. We're glad you're (still) here!
+Welcome to Sure. We're glad you're here!
 
 ## TL;DR
 
@@ -17,7 +17,7 @@ To get started as a contributor, read the following in order:
 
 ## Project Management and Release Cycle
 
-To learn more about how they used to plan the Roadmap, work on projects, and release new versions of Maybe, please check out the [Project Management and Release Cycle Guide](https://github.com/we-promise/sure/wiki/Project-Management-and-Release-Cycle) - we'll get our act together on the community fork soon!
+To learn more about how they used to plan the Roadmap, work on projects, and release new versions of Sure, please check out the [Project Management and Release Cycle Guide](https://github.com/we-promise/sure/wiki/Project-Management-and-Release-Cycle) - we'll get our act together on the community fork soon!
 
 ## We are a WIP!
 
