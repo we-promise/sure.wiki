@@ -7,8 +7,6 @@ Welcome to Sure. We're glad you're here!
 
 ## How to Contribute
 
-If you have questions, [read the discussions](https://github.com/maybe-finance/maybe/discussions/new?category=general).
-
 To get started as a contributor, read the following in order:
 
 1. [Read the old Vision](https://github.com/maybe-finance/maybe/wiki/vision) - soon to be updated!
