@@ -12,12 +12,12 @@ If you have questions, [read the discussions](https://github.com/maybe-finance/m
 To get started as a contributor, read the following in order:
 
 1. [Read the old Vision](https://github.com/maybe-finance/maybe/wiki/vision) - soon to be updated!
-2. [Read the "Contributing Effectively" guide](https://github.com/maybe-finance/maybe/wiki/How-to-Contribute-Effectively-to-this-Project)
-3. [Read the Contributor Rules and Instructions](https://github.com/maybe-finance/maybe/blob/main/CONTRIBUTING.md)
+2. [Read the "Contributing Effectively" guide](https://github.com/we-promise/sure/wiki/How-to-Contribute-Effectively-to-Sure)
+3. [Read the Contributor Rules and Instructions](https://github.com/we-promise/sure/blob/main/CONTRIBUTING.md)
 
 ## Project Management and Release Cycle
 
-To learn more about how they used to plan the Roadmap, work on projects, and release new versions of Maybe, please check out the [Project Management and Release Cycle Guide](https://github.com/maybe-finance/maybe/wiki/Project-Management-and-Release-Cycle) - we'll get our act together on the community fork soon!
+To learn more about how they used to plan the Roadmap, work on projects, and release new versions of Maybe, please check out the [Project Management and Release Cycle Guide](https://github.com/we-promise/sure/wiki/Project-Management-and-Release-Cycle) - we'll get our act together on the community fork soon!
 
 ## We are a WIP!
 
