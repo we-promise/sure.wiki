@@ -51,10 +51,24 @@ brew services start postgresql
 
 ## Install other dependencies
 
-The app uses `ActiveStorage`, which requires some 3rd party libraries to be installed on your system.  For the app to work properly, you'll need to install `libvips`:
+The app uses `ActiveStorage`, which requires some 3rd party libraries to be installed on your system. For the app to work properly, you'll need `libvips` and Redis:
 
+```sh
+brew install vips redis
 ```
-brew install vips
+
+Start Redis as a service:
+
+```sh
+brew services start redis
+```
+
+If you do not have Redis running, `bin/dev` will start Rails but Sidekiq will fail to boot.
+
+If you prefer not to run Redis as a background service, you can also start it manually in another terminal:
+
+```sh
+redis-server --port 6379
 ```
 
 ### Setup user
