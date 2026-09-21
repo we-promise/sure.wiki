@@ -19,6 +19,6 @@ While we generally will NOT accept new features without prior discussion, we do 
 
 ### How do I know what's ready to be worked on?
 
-- If it has a bounty on it, go for it!
-- If it is an open issue and is in the **Ready** column of any of our projects, go for it!
-- If you're unsure, just comment on the issue and ask 
+- If you discussed it with us on Discord, that's the best way to move forward confidently.
+- If it is an open issue and there's agreement on next steps, go for it!
+- If you're unsure, just comment on the issue and ask.
